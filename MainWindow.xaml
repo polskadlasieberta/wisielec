@@ -1,0 +1,42 @@
+﻿<Window x:Class="wisielec.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Wisielec" Height="480" Width="800">
+    <Grid Margin="12">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="350"/>
+            <ColumnDefinition Width="12"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+
+        <Border Grid.Column="0" BorderBrush="Gray" BorderThickness="1" Padding="8" CornerRadius="4">
+            <Canvas Name="HangmanCanvas" Width="320" Height="360" Background="White"/>
+        </Border>
+
+        <StackPanel Grid.Column="2" Margin="4" VerticalAlignment="Top" >
+            <TextBlock Name="WordTextBlock"
+                       FontSize="28"
+                       FontWeight="Bold"
+                       Text="---"
+                       TextWrapping="Wrap"
+                       Margin="4"/>
+            <TextBlock Name="StatusTextBlock"
+                       FontSize="14"
+                       Foreground="DarkSlateGray"
+                       Margin="4"/>
+
+            <WrapPanel Name="LettersPanel"
+                       Margin="4"
+                       HorizontalAlignment="Left"
+                       ItemHeight="40"
+                       ItemWidth="40"/>
+
+            <StackPanel Orientation="Horizontal" Margin="4" VerticalAlignment="Top">
+                <Button Name="NewGameButton" Content="Nowa gra" Width="100" Height="36" Margin="0,8,8,0"/>
+                <Button Name="RevealButton" Content="Pokaż słowo" Width="120" Height="36" Margin="0,8,8,0"/>
+                <TextBlock Name="AttemptsTextBlock" VerticalAlignment="Center" Margin="8,8,0,0"/>
+            </StackPanel>
+        </StackPanel>
+    </Grid>
+</Window>
+
